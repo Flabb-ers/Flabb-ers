@@ -16,6 +16,6 @@ Saat ini saya sedang mempelajari desain sistem lebih dalam untuk meningkatkan ke
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,ai,arch" />
+    <img src="https://skillicons.dev/icons?i=vscode,windows,arch" />
   </a>
 </p>
